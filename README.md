@@ -5,11 +5,11 @@ Testovací verze aplikace pro Android
 
 <p align="center">
   <img src="01.jpg" width="200">
-  <img src="02" width="200">
-  <img src="03" width="200">
+  <img src="02.jpg" width="200">
+  <img src="03.jpg" width="200">
   <img src="04.jpg" width="200">
-  <img src="05" width="200">
-  <img src="06" width="200">
+  <img src="05.jpg" width="200">
+  <img src="06.jpg" width="200">
 
 ## 💡 QR kód pro stažení aplikace
 
