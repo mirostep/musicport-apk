@@ -1,10 +1,23 @@
 # musicport-apk
 Testovací verze aplikace pro Android
 
-echo "# musicport-apk" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/mirostep/musicport-apk.git
-git push -u origin main
+## 📱 Ukázky aplikace
+
+<p align="center">
+  <img src="01.jpg" width="200">
+  <img src="02" width="200">
+  <img src="03" width="200">
+  <img src="04.jpg" width="200">
+  <img src="05" width="200">
+  <img src="06" width="200">
+
+## 💡 QR kód pro stažení aplikace
+
+<p align="center">
+  <img src="NOTES_QR_stazeni.png" width="200">
+</p>
+
+<p align="center">
+  Naskenujte QR kód fotoaparátem mobilního telefonu
+  a stáhněte instalační soubor NOTES.
+</p>
