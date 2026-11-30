@@ -1,7 +1,7 @@
 # musicport-apk
 Testovací verze aplikace pro Android
 
-https://drive.google.com/file/d/15idxyLetEpSJrGeH8dkKrc_DtfvhvVjP/view?usp=drive_link
+https://appdrop.sh/install/m1mZcOMZ
 
 ## 📱 Ukázky aplikace
 
